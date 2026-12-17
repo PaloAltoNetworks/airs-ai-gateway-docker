@@ -1,5 +1,9 @@
 # Prisma AIRS AI Gateway — Docker
 
+> [!WARNING]
+> **This repository is archived and no longer maintained.**
+> Refer to the upstream documentation instead: <https://github.com/Portkey-AI/gateway/>
+
 The [AI Gateway](https://docs.paloaltonetworks.com/ai-runtime-security/administration/configure-ai-gateway)
 hybrid deployment runs the data plane inside your own network: LLM traffic never leaves it, and MCP
 servers are registered locally instead of round-tripping through the SaaS. Upstream it ships only as
